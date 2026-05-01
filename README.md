@@ -15,7 +15,7 @@ My name is yVbz-Dev, or Vbz for short. I'm a 13 year old brazilian developer who
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ## Current projects 🛠️
-# eLang 📜
+### eLang 📜
 eLang is a programming language built in go, It has features such as 
 - Variables
 - Print statements
