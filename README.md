@@ -1,4 +1,4 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Vbz-Dev&fontSize=70)
+![header](https://capsule-render.vercel.app/api?type=waving&color=42F5FF&height=200&section=header&text=Vbz-Dev&fontSize=70)
 
 # Hi there 👋
 
